@@ -1,0 +1,28 @@
+cat > .gitignore <<'EOF'
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Virtual environments
+env/
+venv/
+.venv/
+
+# Local databases and logs
+*.db
+*.sqlite3
+traces*.jsonl
+*.log
+
+# Generated vector database
+chroma_store/
+chroma_eval/
+
+# Secrets
+.env
+.env.*
+
+# Jupyter
+.ipynb_checkpoints/
+EOF
